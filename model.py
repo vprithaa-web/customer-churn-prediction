@@ -2,6 +2,7 @@
 # Customer Churn Prediction
 # Logistic Regression vs Random Forest
 
+import joblib
 import pandas as pd
 
 from sklearn.model_selection import train_test_split
@@ -54,6 +55,8 @@ drop_columns = [
     "Count",
     "Country",
     "State",
+    "Latitude",
+    "Longitude",
     "City",
     "Zip Code",
     "Lat Long",
@@ -233,5 +236,10 @@ plt.tight_layout()
 plt.show()
 
 print("\nCustomer Churn project completed successfully!")
+
+# Save the trained model for the website
+joblib.dump(rf_model, "churn_model.pkl")
+
+print("Trained model saved successfully!")
 
 

@@ -1,3 +1,8 @@
+
 pandas
 scikit-learn
 matplotlib
+streamlit
+joblib
+
+Add ChurnIQ Streamlit application with ML prediction and analytics

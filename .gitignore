@@ -3,3 +3,18 @@ __pycache__/
 .venv/
 venv/
 .env
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# ChurnIQ local database
+*.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Dataset - keep local
+*.csv
